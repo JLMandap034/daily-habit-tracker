@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Daily Habit Tracker icon">
+  <defs>
+    <linearGradient id="habitGradient" x1="12" y1="10" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14b8a6" />
+      <stop offset="1" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="18" fill="url(#habitGradient)" />
+  <rect x="12" y="12" width="40" height="40" rx="14" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="2" />
+  <path d="M23 22.5h8.5c7.8 0 13.5 4.8 13.5 12.2S39.3 47 31.5 47H23z" fill="#ffffff" />
+  <path d="M31 32.4l4.4 4.3 8.6-9.1" fill="none" stroke="#14b8a6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" />
+</svg>
